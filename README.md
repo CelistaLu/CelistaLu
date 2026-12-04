@@ -13,10 +13,12 @@ I implemented midpoint dead reckoning for a simulated differential-drive robot a
 **Indoor exploration** · Team project  
 Our robot explores an unknown indoor environment in Gazebo. I work on odometry, localisation, and connecting those components to the rest of our ROS 2 system.
 
-### Lately
+### What I’m studying
+
+My final-year modules at Birmingham include Intelligent Robotics, Machine Learning, and Neural Computation.
 
 I’ve been studying reinforcement learning and language modelling with a group at Tongji University (CS285 and CS336). I’m now working through CS329A on self-improving AI agents.
 
-When I close my laptop, my favourite way to spend a day is on a hiking trail. 🥾
+Outside robotics, I enjoy hiking, climbing, travelling, and listening to music.
 
 [Find me on LinkedIn ↗](https://www.linkedin.com/in/yuxuan-lu-981324350/)
