@@ -1,40 +1,22 @@
-<div align="center">
+# Hi, I’m Yuxuan Lu 👋
 
-# Hi, I’m Yuxuan 👋
+I’m a final-year Computer Science student at the University of Birmingham. I’m curious about how robots make decisions with incomplete information.
 
-**Final-year Computer Science student at the University of Birmingham**
+> **Should a robot help, ask, or wait?**  
+> In my final-year project, I’m exploring what a robot should do when it can’t tell which part a person needs. I’ve built a rule-based baseline and an initial Q-learning policy. One case I’ve tested is what happens when the clue the robot is waiting for never arrives.
 
-I’m curious about how robots can work with people<br>
-when they don’t know exactly what someone needs.
+### A few things I’ve built
 
-![Python](https://img.shields.io/badge/Python-4338CA?style=flat-square&logo=python&logoColor=white)
-![ROS 2 Jazzy](https://img.shields.io/badge/ROS_2-Jazzy-4338CA?style=flat-square&logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-4338CA?style=flat-square)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0369A1?style=flat-square)](https://www.linkedin.com/in/yuxuan-lu-981324350/)
+**Mobile robot localisation** · Individual project  
+I implemented midpoint dead reckoning for a simulated differential-drive robot and ran Monte Carlo experiments to see how its position estimate drifts under different levels of motion noise.
 
-</div>
+**Indoor exploration** · Team project  
+Our robot explores an unknown indoor environment in Gazebo. I work on odometry, localisation, and connecting those components to the rest of our ROS 2 system.
 
----
+### Lately
 
-## 🤖 What I’m building
+I’ve been studying reinforcement learning and language modelling with a group at Tongji University (CS285 and CS336). I’m now working through CS329A on self-improving AI agents.
 
-### Should a robot help, ask, or wait?
-*Final-year project · In progress*
+When I close my laptop, my favourite way to spend a day is on a hiking trail. 🥾
 
-I’m building a small prototype to explore that choice when a person’s intent is unclear. I’ve implemented an initial Q-learning policy and tested a scenario where the robot’s cue never arrives.
-
-### How does a robot explore somewhere new?
-*Autonomous indoor exploration · Team project*
-
-Our team built a simulated mobile robot to explore an unknown indoor environment. I worked on odometry, localisation, and ROS 2 / Gazebo integration.
-
-### How far does a robot’s pose estimate drift?
-*Mobile robot localisation · Individual coursework*
-
-I implemented midpoint dead reckoning for a differential-drive robot and ran Monte Carlo experiments to see how motion noise affects pose estimates.
-
-## 🌱 What I’m learning
-
-Through group study at Tongji University, I’ve worked through deep reinforcement learning (CS285) and language modelling (CS336). I’m currently studying self-improving AI agents (CS329A).
-
-Away from my laptop, I’m usually happiest out on a hiking trail. 🥾
+[Find me on LinkedIn ↗](https://www.linkedin.com/in/yuxuan-lu-981324350/)
